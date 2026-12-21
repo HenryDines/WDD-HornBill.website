@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Membership Plan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="main">
+
+  <section id="hero">
+    <div class="hero-text">
+      <h1>Gym Membership Plan</h1>
+      <p class="lead">Choose a plan and join FitLife Gym today.</p>
+    </div>
+  </section>
+
+  <form action="#" method="post" id="joinForm">
+
+    <!-- 1. Account: text, email, password, tel, url, search -->
+    <fieldset>
+      <legend>1. Your account</legend>
+
+      <div class="field">
+        <label for="fullname">Full name *</label> <br>
+        <input type="text" id="fullname" name="fullname" placeholder="e.g. Aisha binti Ahmad" required>
+      </div>
+      <br>
+
+      <div class="field">
+        <label for="email">Email *</label> <br>
+        <input type="email" id="email" name="email" placeholder="name@example.com" required>
+      </div>
+      <br>
+
+      <div class="field">
+        <label for="password">Password * (at least 8 characters)</label> <br>
+        <input type="password" id="password" name="password" minlength="8" required>
+        <br>
+        <input type="checkbox" id="showPassword">
+        <label for="showPassword">Show password</label>
+      </div>
+      <br>
+
+      <div class="field">
+        <label for="phone">Phone number</label> <br>
+        <input type="tel" id="phone" name="phone" placeholder="012-345 6789" pattern="[0-9\- ]{9,14}">
+      </div>
+      <br>
+
+      <div class="field">
+        <label for="website">Website or social page</label> <br>
+        <input type="url" id="website" name="website" placeholder="https://">
+      </div>
+      <br>
+
+      <div class="field">
+        <label for="found">How did you find us?</label> <br>
+        <input type="search" id="found" name="found" placeholder="Search or type an answer">
+      </div>
+      <br>
+    </fieldset>
+    <br>
+
+    <!-- 2. Plan: radio buttons -->
+    <fieldset>
+      <legend>2. Choose your plan *</legend>
+
+      <div class="field">
+        <input type="radio" id="basic" name="plan" value="89" required>
+        <label for="basic">Basic - RM 89 / month</label> <br>
+        <small>Gym access on weekdays (6am - 4pm), locker room.</small>
+      </div>
+      <br>
+
+      <div class="field">
+        <input type="radio" id="standard" name="plan" value="149">
+        <label for="standard">Standard - RM 149 / month</label> <br>
+        <small>24/7 gym access, unlimited group classes, locker room, sauna.</small>
+      </div>
+      <br>
+
+      <div class="field">
+        <input type="radio" id="premium" name="plan" value="249">
+        <label for="premium">Premium - RM 249 / month</label> <br>
+        <small>Everything in Standard, 2 personal training sessions per month, workout and meal plan, towel service.</small>
+      </div>
+      <br>
+    </fieldset>
+    <br>
+
+    <!-- 3. Details: select, date, number, range -->
+    <fieldset>
+      <legend>3. Membership details</legend>
+
+      <div class="field">
+        <label for="duration">Billing period *</label> <br>
+        <select id="duration" name="duration" required>
+          <option value="">-- Select --</option>
+          <option value="0">Monthly</option>
+          <option value="10">6 months (save 10%)</option>
+          <option value="20">Yearly (save 20%)</option>
+        </select>
+      </div>
+      <br>
+
+      <div class="field">
+        <label for="startdate">Start date *</label> <br>
+        <input type="date" id="startdate" name="startdate" required>
+      </div>
+      <br>
+
+      <div class="field">
+        <label for="guests">Number of guest passes (0 - 5)</label> <br>
+        <input type="number" id="guests" name="guests" min="0" max="5" value="0">
+      </div>
+      <br>
+
+      <div class="field">
+        <label for="days">How many days a week will you train? <span id="daysValue">3</span></label> <br>
+        <input type="range" id="days" name="days" min="1" max="7" value="3">
+      </div>
+      <br>
+    </fieldset>
+    <br>
+
+    <!-- 4. Add-ons: checkbox -->
+    <fieldset>
+      <legend>4. Add-ons (optional)</legend>
+
+      <div class="field">
+        <input type="checkbox" id="locker" name="addons" value="15">
+        <label for="locker">Personal locker (+ RM 15 / month)</label>
+      </div>
+      <br>
+
+      <div class="field">
+        <input type="checkbox" id="towel" name="addons" value="10">
+        <label for="towel">Towel service (+ RM 10 / month)</label>
+      </div>
+      <br>
+
+      <div class="field">
+        <input type="checkbox" id="trainer" name="addons" value="60">
+        <label for="trainer">Extra personal training session (+ RM 60 / month)</label>
+      </div>
+      <br>
+    </fieldset>
+    <br>
+
+    <!-- 5. Extra info: textarea -->
+    <fieldset>
+      <legend>5. Extra information</legend>
+
+      <div class="field">
+        <label for="goals">Your fitness goals</label> <br>
+        <textarea id="goals" name="goals" rows="4" cols="40" placeholder="e.g. lose weight, build muscle, improve stamina"></textarea>
+      </div>
+      <br>
+
+      <div class="field">
+        <label for="health">Health conditions we should know about</label> <br>
+        <textarea id="health" name="health" rows="3" cols="40"></textarea>
+      </div>
+      <br>
+    </fieldset>
+    <br>
+
+    <!-- 6. Agreement and submit -->
+    <fieldset>
+      <legend>6. Confirm</legend>
+
+      <div id="totalBox">
+        Estimated total: <strong id="total">RM 0.00</strong> per month
+      </div>
+      <br>
+
+      <div class="field">
+        <input type="checkbox" id="agree" name="agree" required>
+        <label for="agree">I agree to the terms and conditions *</label>
+      </div>
+      <br>
+
+      <p id="message" class="error"></p>
+
+      <button type="submit">Join now</button>
+      <button type="reset" id="resetBtn">Clear form</button>
+    </fieldset>
+
+  </form>
+
+</main>
+
+<script>
+    // ---------- 1. Get the elements we need ----------
+    var form = document.getElementById("joinForm");
+    var password = document.getElementById("password");
+    var showPassword = document.getElementById("showPassword");
+    var days = document.getElementById("days");
+    var daysValue = document.getElementById("daysValue");
+    var duration = document.getElementById("duration");
+    var startDate = document.getElementById("startdate");
+    var totalText = document.getElementById("total");
+    var message = document.getElementById("message");
+    var resetBtn = document.getElementById("resetBtn");
+
+    // ---------- 2. Show / hide the password ----------
+    showPassword.addEventListener("change", function () {
+        if (showPassword.checked) {
+            password.type = "text";
+        } else {
+            password.type = "password";
+        }
+    });
+
+    // ---------- 3. Show the slider number ----------
+    days.addEventListener("input", function () {
+        daysValue.innerHTML = days.value;
+    });
+
+    // ---------- 4. Stop users picking a date in the past ----------
+    var today = new Date().toISOString().split("T")[0];
+    startDate.min = today;
+
+    // ---------- 5. Calculate the total price ----------
+    function calculateTotal() {
+        var total = 0;
+
+        // Add the price of the chosen plan
+        var chosenPlan = document.querySelector('input[name="plan"]:checked');
+        if (chosenPlan) {
+            total = total + Number(chosenPlan.value);
+        }
+
+        // Add the price of each ticked add-on
+        var addons = document.querySelectorAll('input[name="addons"]:checked');
+        for (var i = 0; i < addons.length; i++) {
+            total = total + Number(addons[i].value);
+        }
+
+        // Take off the discount (0, 10 or 20 percent)
+        if (duration.value !== "") {
+            var discount = Number(duration.value);
+            total = total - (total * discount / 100);
+        }
+
+        totalText.innerHTML = "RM " + total.toFixed(2);
+    }
+
+    // Run the calculation whenever the user changes anything in the form
+    form.addEventListener("change", calculateTotal);
+
+    // ---------- 6. When the form is submitted ----------
+    form.addEventListener("submit", function (event) {
+        // Stop the page from reloading
+        event.preventDefault();
+
+        var name = document.getElementById("fullname").value;
+
+        // Simple check: the user must pick a plan
+        var chosenPlan = document.querySelector('input[name="plan"]:checked');
+        if (!chosenPlan) {
+            message.innerHTML = "Please choose a plan.";
+            return;
+        }
+
+        message.innerHTML = "";
+        alert("Thank you, " + name + "! Your total is " + totalText.innerHTML + " per month.");
+    });
+
+    // ---------- 7. Reset button also clears the total ----------
+    resetBtn.addEventListener("click", function () {
+        totalText.innerHTML = "RM 0.00";
+        daysValue.innerHTML = "3";
+        message.innerHTML = "";
+        password.type = "password";
+    });
+</script>
+
+</body>
+</html>
