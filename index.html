@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hornbill Martial Arts Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <a href="index.html">
+            <img src="images/logo.png" alt="Academy Logo" class="logo">
+        </a>
+
+        <div class="header-right">
+            <a href="pricing.html" class="pricing-btn">Pricing</a>
+
+            <button class="menu-btn" type="button" aria-label="Open menu" onclick="toggleMenu()">&#9776;</button>
+        </div>
+
+    </header>
+
+    <nav id="nav-menu" class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="About Us.html">About us</a>
+        <a href="Time Schedule.html">Time Schedule</a>
+        <a href="form.html">Free Trial</a>
+        <a href="membership.html">Membership</a>
+    </nav>
+
+    <section class="banner">
+        <img id="banner-img" src="images/banner.jpg" alt="Martial Arts Training">
+
+        <button class="prev-btn" type="button" aria-label="Previous image" onclick="previousImage()">&#10094;</button>
+
+        <button class="next-btn" type="button" aria-label="Next image" onclick="nextImage()">&#10095;</button>
+
+    </section>
+
+    <div class="dots">
+        <span id="dot0" class="dot active"></span>
+        <span id="dot1" class="dot"></span>
+        <span id="dot2" class="dot"></span>
+        <span id="dot3" class="dot"></span>
+        <span id="dot4" class="dot"></span>
+    </div>
+
+    <section class="intro">
+        <h1>Hornbill Martial Arts Academy</h1>
+        <p>Train with us and build your confidence.</p>
+        <button type="button" onclick="window.location.href='form.html'" class="join-btn">Join Now</button>
+    </section>
+    
+
+<section class="programmes">
+    <h2>Our Programmes</h2>
+
+    <div class="programme-list">
+
+        <div class="programme-card">
+            <img src="images/karate.jpg" alt="Karate">
+            <p>Karate</p>
+        </div>
+
+        <div class="programme-card">
+            <img src="images/muaythai.png" alt="Muay Thai">
+            <p>Muay Thai</p>
+        </div>
+
+        <div class="programme-card">
+            <img src="images/judo.png" alt="Judo">
+            <p>Judo</p>
+        </div>
+
+        <div class="programme-card">
+            <img src="images/jiujitsu.png" alt="Jiu-Jitsu">
+            <p>Jiu-Jitsu</p>
+        </div>
+
+     </div>
+
+</section>
+
+<section class="action-buttons">
+
+    <button type="button" class="action-btn" onclick="window.location.href='programmes.html'">
+        View All Programmes
+    </button>
+
+    <button type="button" class="action-btn" onclick="window.location.href='form.html'">
+        Book a Free Trial
+    </button>
+
+<button type="button" class="membership-btn" onclick="window.location.href='membership.html'">
+    Join Our Membership
+</button>
+
+</section>
+
+<footer class="footer">
+    <h2>Opening Hours</h2>
+
+    <p>Monday - Friday</p>
+    <p>9:00 AM - 9:00 PM</p>
+
+    <p>Saturday - Sunday</p>
+    <p>9:00 AM - 6:00 PM</p>
+
+    <p1>Lot 12, Jalan Gold, Miri</p1><br>
+    <p2>+0612345678</p2>
+
+</footer>
+
+<a href="#" class="whatsapp-btn">
+    <img src="images/whatsapp.jpg" alt="WhatsApp">
+</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
