@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="membership.html">Membership</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="contact.html">Contact Us</a>
+</nav>
+
+<main id="main">
+
+  <section id="hero">
+    <div class="hero-text">
+      <h1>Contact Us</h1>
+      <p class="lead">Questions about classes or membership? Get in touch.</p>
+    </div>
+  </section>
+
+  <!-- Instructor details -->
+  <section class="price-section">
+    <h2>Instructor Details</h2>
+    <table class="price-table">
+      <tr>
+        <th>Name and Role</th>
+        <th>Details</th>
+      </tr>
+      <tr>
+        <td>Mauricio Gomez (Gym Owner / Head Martial Arts Coach)</td>
+        <td>
+          <ul>
+            <li>Coaches in all martial arts</li>
+            <li>4th Dan Black Belt – Judo</li>
+            <li>3rd Dan Black Belt – Jiu-jitsu</li>
+            <li>1st Dan Black Belt – Karate</li>
+            <li>Accredited Muay Thai Coach</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td>Vannessa Peter (Assistant Martial Arts Coach)</td>
+        <td>5th Dan Karate</td>
+      </tr>
+      <tr>
+        <td>Azwan Ahmad (Assistant Martial Arts Coach)</td>
+        <td>
+          <ul>
+            <li>2nd Dan Black Belt – Jiu-jitsu</li>
+            <li>1st Dan Black Belt – Judo</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td>Jayziah Wan (Assistant Martial Arts Coach)</td>
+        <td>
+          <ul>
+            <li>Accredited Muay Thai Coach</li>
+            <li>3rd Dan Black Belt – Karate</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td>Sakinah Ali (Fitness Coach)</td>
+        <td>
+          <ul>
+            <li>BSc in Sports Science</li>
+            <li>Qualified in Health and Nutrition</li>
+            <li>Specialises in strength and conditioning for combat athletes</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td>Harpreet Kaur (Fitness Coach)</td>
+        <td>
+          <ul>
+            <li>BSc in Physiotherapy</li>
+            <li>MSc in Sports Science</li>
+          </ul>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Contact details (replace the placeholders with your real details) -->
+  <section class="price-section">
+    <h2>Find Us</h2>
+    <p><strong>Address:</strong> our gym address</p>
+    <p><strong>Phone:</strong> [016 215 3456]</p>
+    <p><strong>Email:</strong> [info@yourgym.com]</p>
+    <p><strong>Opening hours:</strong> [Monday - Friday, 6am - 10pm]</p>
+  </section>
+
+  <!-- Contact form -->
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Send us a message</legend>
+
+      <div class="field">
+        <label for="name">Your name *</label> <br>
+        <input type="text" id="name" name="name" placeholder="e.g. Aisha binti Ahmad" required>
+      </div>
+      <br>
+
+      <div class="field">
+        <label for="email">Email *</label> <br>
+        <input type="email" id="email" name="email" placeholder="name@example.com" required>
+      </div>
+      <br>
+
+      <div class="field">
+        <label for="phone">Phone number</label> <br>
+        <input type="tel" id="phone" name="phone" placeholder="012-345 6789" pattern="[0-9\- ]{9,14}">
+      </div>
+      <br>
+
+      <div class="field">
+        <label for="topic">What is your message about? *</label> <br>
+        <select id="topic" name="topic" required>
+          <option value="">-- Select --</option>
+          <option value="membership">Membership</option>
+          <option value="pricing">Pricing</option>
+          <option value="course">Self-defence course</option>
+          <option value="training">Personal training</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <br>
+
+      <div class="field">
+        <label for="message">Message *</label> <br>
+        <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+      </div>
+      <br>
+
+      <button type="submit">Send message</button>
+      <button type="reset">Clear form</button>
+    </fieldset>
+  </form>
+
+</main>
+
+</body>
+</html>
