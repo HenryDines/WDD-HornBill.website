@@ -399,7 +399,7 @@ body{
     z-index: 10;
 }
 
-@media (min-width: 768px){
+@media (min-width: 1024px){
     .header .nav-menu{
         display: flex !important;
         position: static;
@@ -560,4 +560,110 @@ body{
 
 .pricing-page .note a {
     color: #D4AF37;
+}
+
+/* Contact Us Page */
+
+.contact-page {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.contact-page h1 {
+    color: #D4AF37;
+    text-align: center;
+    font-size: 28px;
+}
+
+.contact-page .lead {
+    text-align: center;
+}
+
+.contact-page h2 {
+    color: #D4AF37;
+}
+
+.contact-page .price-section {
+    margin-bottom: 30px;
+}
+
+.contact-page .price-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.contact-page .price-table th,
+.contact-page .price-table td {
+    border: 1px solid #D4AF37;
+    padding: 12px;
+    text-align: left;
+}
+
+.contact-page .price-table th {
+    background-color: #D4AF37;
+    color: black;
+}
+
+.contact-page .price-table ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.contact-page form {
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+.contact-page fieldset {
+    border: 1px solid #D4AF37;
+    border-radius: 10px;
+    padding: 20px;
+    min-width: 0;
+}
+
+.contact-page legend {
+    color: #D4AF37;
+    font-size: 22px;
+}
+
+.contact-page input,
+.contact-page select,
+.contact-page textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color: white;
+    color: black;
+}
+
+.contact-page textarea {
+    resize: vertical;
+}
+
+.contact-page button[type="submit"] {
+    width: 100%;
+    background-color: red;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-page button[type="reset"] {
+    width: 100%;
+    background-color: black;
+    color: #D4AF37;
+    padding: 12px;
+    border: 1px solid #D4AF37;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 10px;
+    cursor: pointer;
 }

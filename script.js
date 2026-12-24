@@ -53,6 +53,10 @@ function toggleMenu(){
 function submitForm(event){
     event.preventDefault();
 
-    alert("Form completed successfully! This is a demo submission.");
+    alert("Free trial registration successful!");
 }
 
+function submitContactForm(event){
+    event.preventDefault();
+    alert("Message submitted successfully!");
+}
