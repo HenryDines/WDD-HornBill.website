@@ -3,16 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gym Membership Plan</title>
+    <title>Membership | Hornbill Martial Arts Academy</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main id="main">
+  <header class="header">
+    <a href="index.html">
+        <img src="images/logo.png" alt="Academy Logo" class="logo">
+    </a>
+
+    <nav id="nav-menu" class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="About Us.html">About us</a>
+        <a href="Time Schedule.html">Time Schedule</a>
+        <a href="form.html">Free Trial</a>
+        <a href="membership.html">Membership</a>
+    </nav>
+
+    <div class="header-right">
+        <a href="pricing.html" class="pricing-btn">Pricing</a>
+
+        <button class="menu-btn" type="button" aria-label="Open menu" onclick="toggleMenu()">&#9776;</button>
+    </div>
+</header>
+<main id="main" class="membership-page">
 
   <section id="hero">
     <div class="hero-text">
-      <h1>Gym Membership Plan</h1>
-      <p class="lead">Choose a plan and join FitLife Gym today.</p>
+      <h1>Membership Plans</h1>
+      <p class="lead">Choose a plan and join Hornbill Martial Arts Academy today.</p>
     </div>
   </section>
 
@@ -206,7 +225,24 @@
 
   </form>
 
-</main>
+  </main>
+
+<footer class="footer">
+    <h2>Opening Hours</h2>
+
+    <p>Monday - Friday</p>
+    <p>9:00 AM - 9:00 PM</p>
+
+    <p>Saturday - Sunday</p>
+    <p>9:00 AM - 6:00 PM</p>
+
+    <p>Lot 12, Jalan Gold, Miri</p>
+    <p>+0612345678</p>
+</footer>
+
+<a href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer" class="whatsapp-btn">
+    <img src="images/whatsapp.jpg" alt="WhatsApp">
+</a>
 
 <script>
     // ---------- 1. Get the elements we need ----------
@@ -289,6 +325,8 @@
         password.type = "password";
     });
 </script>
+
+<script src="script.js"></script>
 
 </body>
 </html>
