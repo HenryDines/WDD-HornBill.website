@@ -8,13 +8,28 @@
 </head>
 <body>
 
-<nav>
-    <a href="membership.html">Membership</a>
-    <a href="pricing.html">Pricing</a>
-    <a href="contact.html">Contact Us</a>
-</nav>
+<header class="header">
+    <a href="index.html">
+        <img src="images/logo.png" alt="Academy Logo" class="logo">
+    </a>
 
-<main id="main">
+    <nav id="nav-menu" class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="About Us.html">About us</a>
+        <a href="Time Schedule.html">Time Schedule</a>
+        <a href="form.html">Free Trial</a>
+        <a href="membership.html">Membership</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="header-right">
+        <a href="pricing.html" class="pricing-btn">Pricing</a>
+
+        <button class="menu-btn" type="button" aria-label="Open menu" onclick="toggleMenu()">&#9776;</button>
+    </div>
+</header>
+
+<main id="main" class="contact-page">
 
   <section id="hero">
     <div class="hero-text">
@@ -90,14 +105,16 @@
   <!-- Contact details (replace the placeholders with your real details) -->
   <section class="price-section">
     <h2>Find Us</h2>
-    <p><strong>Address:</strong> our gym address</p>
-    <p><strong>Phone:</strong> [016 215 3456]</p>
-    <p><strong>Email:</strong> [info@yourgym.com]</p>
-    <p><strong>Opening hours:</strong> [Monday - Friday, 6am - 10pm]</p>
+    <p><strong>Address:</strong> Lot 12, Jalan Gold, Miri</p>
+    <p><strong>Phone:</strong> To be confirmed</p>
+    <p><strong>Email:</strong> To be confirmed</p>
+    <p><strong>Opening Hours:</strong></p>
+    <p>Monday - Friday: 9:00 AM - 9:00 PM</p>
+    <p>Saturday - Sunday: 9:00 AM - 6:00 PM</p>
   </section>
 
   <!-- Contact form -->
-  <form action="#" method="post">
+  <form onsubmit="submitContactForm(event)">
     <fieldset>
       <legend>Send us a message</legend>
 
@@ -109,13 +126,13 @@
 
       <div class="field">
         <label for="email">Email *</label> <br>
-        <input type="email" id="email" name="email" placeholder="name@example.com" required>
+        <input type="email" id="email" name="email" placeholder="e.g. name@example.com" required>
       </div>
       <br>
 
       <div class="field">
         <label for="phone">Phone number</label> <br>
-        <input type="tel" id="phone" name="phone" placeholder="012-345 6789" pattern="[0-9\- ]{9,14}">
+        <input type="tel" id="phone" name="phone" placeholder="e.g. 012-345 6789" pattern="[0-9\- ]{9,14}">
       </div>
       <br>
 
@@ -144,6 +161,25 @@
   </form>
 
 </main>
+
+<footer class="footer">
+    <h2>Opening Hours</h2>
+
+    <p>Monday - Friday</p>
+    <p>9:00 AM - 9:00 PM</p>
+
+    <p>Saturday - Sunday</p>
+    <p>9:00 AM - 6:00 PM</p>
+
+    <p>Lot 12, Jalan Gold, Miri</p>
+    <p>+0612345678</p>
+</footer>
+
+<a href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer" class="whatsapp-btn">
+    <img src="images/whatsapp.jpg" alt="WhatsApp">
+</a>
+
+<script src="script.js"></script>
 
 </body>
 </html>
