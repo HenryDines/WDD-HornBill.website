@@ -87,25 +87,47 @@
       <legend>2. Choose your plan *</legend>
 
       <div class="field">
-        <input type="radio" id="basic" name="plan" value="89" required>
-        <label for="basic">Basic - RM 89 / month</label> <br>
-        <small>Gym access on weekdays (6am - 4pm), locker room.</small>
+        <input type="radio" id="basic" name="plan" value="45" required>
+        <label for="basic">Basic - RM 45 / month</label> <br>
+        <small>(1 martial art – 2 sessions per week)</small>
       </div>
       <br>
 
       <div class="field">
-        <input type="radio" id="standard" name="plan" value="149">
-        <label for="standard">Standard - RM 149 / month</label> <br>
-        <small>24/7 gym access, unlimited group classes, locker room, sauna.</small>
+        <input type="radio" id="standard" name="plan" value="60">
+        <label for="standard">Intermediate - RM 60 / month</label> <br>
+        <small>(1 martial art – 3 sessions per week).</small>
       </div>
       <br>
 
       <div class="field">
-        <input type="radio" id="premium" name="plan" value="249">
-        <label for="premium">Premium - RM 249 / month</label> <br>
-        <small>Everything in Standard, 2 personal training sessions per month, workout and meal plan, towel service.</small>
+        <input type="radio" id="premium" name="plan" value="75">
+        <label for="premium">Advanced - RM 75 / month</label> <br>
+        <small>(any 2 martial arts – 5 sessions per week)</small>
       </div>
       <br>
+
+      <div class="field">
+        <input type="radio" id="elite" name="plan" value="100">
+        <label for="elite">Elite - RM 100 / month</label> <br>
+        <small>(Unlimited classes)</small>
+      </div>
+      <br>
+
+       <div class="field">
+        <input type="radio" id="private" name="plan" value="25">
+        <label for="private">Private martial arts tuition - RM 25 / month</label> <br>
+        <small>per hour </small>
+      </div>
+      <br>
+
+      <div class="field">
+        <input type="radio" id="junior" name="plan" value="45">
+        <label for="junior">Junior membership - RM 45 / month</label> <br>
+        <small>all-kids martial arts sessions </small>
+      </div>
+      <br>
+
     </fieldset>
     <br>
 
@@ -118,8 +140,8 @@
         <select id="duration" name="duration" required>
           <option value="">-- Select --</option>
           <option value="0">Monthly</option>
-          <option value="10">6 months (save 10%)</option>
-          <option value="20">Yearly (save 20%)</option>
+          <option value="10">6 months </option>
+          <option value="20">Yearly </option>
         </select>
       </div>
       <br>
@@ -131,12 +153,6 @@
       <br>
 
       <div class="field">
-        <label for="guests">Number of guest passes (0 - 5)</label> <br>
-        <input type="number" id="guests" name="guests" min="0" max="5" value="0">
-      </div>
-      <br>
-
-      <div class="field">
         <label for="days">How many days a week will you train? <span id="daysValue">3</span></label> <br>
         <input type="range" id="days" name="days" min="1" max="7" value="3">
       </div>
@@ -144,25 +160,25 @@
     </fieldset>
     <br>
 
-    <!-- 4. Add-ons: checkbox -->
+    <!-- Specialist Courses and Fitness Training -->
     <fieldset>
-      <legend>4. Add-ons (optional)</legend>
+      <legend>Specialist Courses and Fitness Training</legend>
 
       <div class="field">
-        <input type="checkbox" id="locker" name="addons" value="15">
-        <label for="locker">Personal locker (+ RM 15 / month)</label>
+        <input type="checkbox" id="course" name="addons" value="300">
+        <label for="course">Six-week beginners' self-defence course (2 × 1-hour sessions per week) (RM 300)</label>
       </div>
       <br>
 
       <div class="field">
-        <input type="checkbox" id="towel" name="addons" value="10">
-        <label for="towel">Towel service (+ RM 10 / month)</label>
+        <input type="checkbox" id="fitness" name="addons" value="10">
+        <label for="fitness">Use of fitness room – per visit (RM 10)</label>
       </div>
       <br>
 
       <div class="field">
         <input type="checkbox" id="trainer" name="addons" value="60">
-        <label for="trainer">Extra personal training session (+ RM 60 / month)</label>
+        <label for="trainer">Personal fitness training – per hour (+ RM 60 / month)</label>
       </div>
       <br>
     </fieldset>
@@ -275,11 +291,7 @@
             total = total + Number(addons[i].value);
         }
 
-        // Take off the discount (0, 10 or 20 percent)
-        if (duration.value !== "") {
-            var discount = Number(duration.value);
-            total = total - (total * discount / 100);
-        }
+      
 
         totalText.innerHTML = "RM " + total.toFixed(2);
     }
