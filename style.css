@@ -194,14 +194,14 @@ body{
     font-size: 16px;
 }
 
-.footer p1{
+.footer .footer-address {
     font-size: 22px;
     margin: 5px 0;
 }
 
-.footer p2 {
-    color:#D4AF37;
-    font-size:22px;
+.footer .footer-phone {
+    color: #D4AF37;
+    font-size: 22px;
     margin: 5px 0;
 }
 

@@ -18,6 +18,7 @@
         <a href="Time Schedule.html">Time Schedule</a>
         <a href="form.html">Free Trial</a>
         <a href="membership.html">Membership</a>
+        <a href="contact.html">Contact Us</a>
     </nav>
 
     <div class="header-right">
@@ -116,8 +117,7 @@
 
        <div class="field">
         <input type="radio" id="private" name="plan" value="25">
-        <label for="private">Private martial arts tuition - RM 25 / month</label> <br>
-        <small>per hour </small>
+        <label for="private">Private martial arts tuition - RM 25 / hour</label> <br>
       </div>
       <br>
 
@@ -178,7 +178,7 @@
 
       <div class="field">
         <input type="checkbox" id="trainer" name="addons" value="60">
-        <label for="trainer">Personal fitness training – per hour (+ RM 60 / month)</label>
+        <label for="trainer">Personal fitness training - RM 60 / hour</label>
       </div>
       <br>
     </fieldset>
@@ -207,7 +207,7 @@
       <legend>6. Confirm</legend>
 
       <div id="totalBox">
-        Estimated total: <strong id="total">RM 0.00</strong> per month
+        Estimated total: <strong id="total">RM 0.00</strong>
       </div>
       <br>
 
@@ -231,13 +231,13 @@
     <h2>Opening Hours</h2>
 
     <p>Monday - Friday</p>
-    <p>9:00 AM - 9:00 PM</p>
+    <p>6:00 AM - 9:00 PM</p>
 
     <p>Saturday - Sunday</p>
-    <p>9:00 AM - 6:00 PM</p>
+    <p>8:00 AM - 6:00 PM</p>
 
-    <p>Lot 12, Jalan Gold, Miri</p>
-    <p>+0612345678</p>
+    <p class="footer-address">Lot 12, Jalan Gold, Miri</p>
+    <p class="footer-phone">+0612345678</p>
 </footer>
 
 <a href="https://web.whatsapp.com/" target="_blank" rel="noopener noreferrer" class="whatsapp-btn">
@@ -314,7 +314,7 @@
         }
 
         message.innerHTML = "";
-        alert("Membership registration successful! Your total is " + totalText.innerHTML + " per month.");
+        alert("Membership registration successful! Your estimated total is " + totalText.innerHTML + ".");
     });
 
     // ---------- 7. Reset button also clears the total ----------
