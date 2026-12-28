@@ -162,7 +162,7 @@
 
     <!-- Specialist Courses and Fitness Training -->
     <fieldset>
-      <legend>Specialist Courses and Fitness Training</legend>
+      <legend>4. Specialist Courses and Fitness Training</legend>
 
       <div class="field">
         <input type="checkbox" id="course" name="addons" value="300">
@@ -251,7 +251,6 @@
     var showPassword = document.getElementById("showPassword");
     var days = document.getElementById("days");
     var daysValue = document.getElementById("daysValue");
-    var duration = document.getElementById("duration");
     var startDate = document.getElementById("startdate");
     var totalText = document.getElementById("total");
     var message = document.getElementById("message");
@@ -303,8 +302,6 @@
     form.addEventListener("submit", function (event) {
         // Stop the page from reloading
         event.preventDefault();
-
-        var name = document.getElementById("fullname").value;
 
         // Simple check: the user must pick a plan
         var chosenPlan = document.querySelector('input[name="plan"]:checked');
