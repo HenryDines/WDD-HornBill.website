@@ -120,10 +120,6 @@ body{
     font-size: 22px;
 }
 
-.programmes h2 a{
-    color:red;
-}
-
 .programme-list{
     display: flex;
     flex-wrap: wrap;
@@ -182,7 +178,6 @@ body{
 }
 
 .footer{
-    right:50px;
     text-align: left;
     padding: 20px 15px;
 }
@@ -592,23 +587,6 @@ body{
     margin-bottom: 30px;
 }
 
-.contact-page .price-table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-.contact-page .price-table th,
-.contact-page .price-table td {
-    border: 1px solid #D4AF37;
-    padding: 12px;
-    text-align: left;
-}
-
-.contact-page .price-table th {
-    background-color: #D4AF37;
-    color: black;
-}
-
 .contact-page .price-table ul {
     padding-left: 20px;
     margin: 0;
@@ -669,5 +647,16 @@ body{
     border-radius: 5px;
     font-size: 16px;
     margin-top: 10px;
+    cursor: pointer;
+}
+
+.trial-form .clear-btn{
+    width: 100%;
+    background-color: black;
+    color: #D4AF37;
+    padding: 12px;
+    border: 1px solid #D4AF37;
+    border-radius: 5px;
+    font-size: 16px;
     cursor: pointer;
 }
